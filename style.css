@@ -1,0 +1,35 @@
+img
+{
+    height: 15vh;
+    width: 15vw;
+   /* border-top-right-radius: 200px;
+    border-top-left-radius: 200px;
+    border-bottom-right-radius: 200px;
+    border-bottom-left-radius: 200px;*/
+    border-radius: 50%;
+}
+body
+{
+    background: linear-gradient(rgb(211, 95, 95),rgb(155, 155, 11),rgb(40, 40, 110),rgb(36, 196, 36));
+    height: 100vh;
+    background-image: url(Cartoon.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+#Pro
+{
+    height: 60vh;
+    width: 24vw;
+    background-color:lightcoral;
+    text-align: center;
+    padding: 50px;
+    border-radius: 70px;
+    box-shadow: 3px 3px 100px red;
+    box-sizing: border-box;
+    margin: 35%;
+    
+    
+}
+
+
